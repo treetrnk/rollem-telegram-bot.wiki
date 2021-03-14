@@ -1,5 +1,5 @@
 # Support the Project and/or Developer
-This bot was created and is worked on in my free time. It is hosted on a server that I keep running with my money. If you would like to say thanks, support further development, or check out some of my other projects, take a look at the links below.
+I created and continue to develop this bot in my free time and I host it on a server that costs money to keep running. If you would like to say thanks, support further development, or check out some of my other projects, take a look at the links below.
 
 ## Code
  - [Github](https://github.com/treetrnk/rollem-telegram-bot)
