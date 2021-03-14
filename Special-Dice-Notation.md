@@ -1,5 +1,3 @@
-# Special Dice Notation
-
 ## Highest/Lowest \*\*NEW\*\*
 You can take only the highest or lowest result from a set of dice by adding an H or L to the dice notation (lowercase works too). This is for rules like D&D 5e's advantage and disadvantage.
 
