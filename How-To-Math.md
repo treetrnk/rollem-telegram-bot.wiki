@@ -4,3 +4,6 @@ Rollem Telegram Bot allows to add, subtract, multiply, and divide numbers and di
 - ## `-` - Dash for subtraction
 - ## `*` - Asterisk for multiplication
 - ## `/` - Forward slash for division
+- ## `(` and `)` - Parentheses for grouping
+
+For example: `/r (8d6+18*3)/2`
