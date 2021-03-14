@@ -1,0 +1,12 @@
+# Commands
+
+## `/roll` and `/r` 
+Both of these commands do the same thing: they roll dice. After the command, use [dice notation](https://en.wikipedia.org/wiki/Dice_notation) (no spaces in the equation) to roll dice, and modifiers, or just do basic math. You can also add a comment after the equation by separating it with a space.
+
+For example: `/r 4d10+3d6 Here's my comment!` (this would roll four ten-sided dice and add the result to three six-sided dice)
+
+## `/rf` (Fate/Fudge Dice)
+The `/rf` command is shorthand for Fate or Fudge dice, which have a plus side (+1), a blank side (0), and a minus sign (-1). By just entering `/rf`, the bot will convert that into `/roll 4df`, which is dice notation for four fate dice. You can also add a modifier to add to the result like this: `/rf 3` (which would roll `4df+3`)
+
+## `/help`
+Help will display a brief message directing you to this wiki page.
