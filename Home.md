@@ -12,7 +12,10 @@ For example: `/r 4d10+3d6 Here's my comment!` (this would roll four ten-sided di
 ### `/rf` (Fate/Fudge Dice)
 The `/rf` command is shorthand for Fate or Fudge dice, which have a plus side (+1), a blank side (0), and a minus sign (-1). By just entering `/rf`, the bot will convert that into `/roll 4df`, which is dice notation for four fate dice. You can also add a modifier to add to the result like this: `/rf 3` (which would roll `4df+3`)
 
-## Special Notation
+### `/help`
+Help will display a brief message directing you to this wiki page.
+
+## Special Dice Notation
 
 ### Highest/Lowest \*\*NEW\*\*
 You can take only the highest or lowest result from a set of dice by adding an H or L to the dice notation (lowercase works too). This is for rules like D&D 5e's advantage and disadvantage.
