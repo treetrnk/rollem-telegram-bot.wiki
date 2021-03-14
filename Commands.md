@@ -12,3 +12,5 @@ The `/rf` command is shorthand for Fate or Fudge dice, which have a plus side (+
 
 ## `/help`
 Help will display a brief message directing you to this wiki page.
+
+# [Special Dice Notation]()
